@@ -1,6 +1,6 @@
 def add(a: float, b: float) -> float:
-    """Return the sum of a and b."""
-    return a + b
+    """Return the sum of a and b, rounded to avoid float precision drift."""
+    return round(a + b, 10)
 
 
 def subtract(a: float, b: float) -> float:
